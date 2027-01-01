@@ -14,3 +14,5 @@ Entry for the make.fun bounty "Make the best curling game".
 [![reward](https://make.fun/badge/best-curling-game-20261228-2125/kc611839-rgb/frostline-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 Entered on [make.fun](https://make.fun/bounty/best-curling-game-20261228-2125).
+
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
