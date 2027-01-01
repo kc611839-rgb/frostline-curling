@@ -1,0 +1,10 @@
+# Frostline Curling
+
+A complete, original curling game in one offline HTML file. You (red) vs the
+Frostline AI (yellow): 3 ends, 4 stones each, mouse aim with a curved prediction
+line, hold-to-charge power, A/D curl, sweeping with a glossy brush trail, elastic
+stone collisions, hog-line rules, hammer and score on screen, synthesized sound.
+
+Open `game/index.html` in a desktop browser to play. No network requests.
+
+Entry for the make.fun bounty "Make the best curling game".
